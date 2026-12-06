@@ -1,0 +1,28 @@
+---
+title: "Session XV: Practical AI Operations Lab"
+---
+
+[← All session summaries](../sessions.qmd) · [← Previous: Session XIV](session-14.qmd)
+
+**Date:** December 2, 2026 at 15:40 UTC · **Presenter:** Seth Odhiambo Onyango · **Type:** Hands-On Lab (37 minutes 59 seconds)
+
+## What we covered
+
+- **Jupyter notebooks** - Interactive documents mixing text and runnable code
+- **Loading LLM2 model** - Setup, dependencies (Transformers, PyTorch), Hugging Face
+- **Defining test questions** - Six production-relevant questions from yesterday's theory
+- **Collecting telemetry** - Latency, tokens, cost, quality signals
+- **System prompting** - How to tell AI what to focus on
+- **Calculating metrics** - P50, P95, mean latency, cost, compliance rates
+- **Understanding P95** - Why worst case matters more than average
+- **Alert thresholds** - Latency, format compliance, operational relevance
+- **Failed response analysis** - Reading what AI actually said, not just numbers
+- **Practical exercise** - Create monitoring report with actionable recommendations
+
+## Key insight
+
+> P95 latency matters more than average. One user waiting 30 seconds while others wait 3 seconds ruins the experience. Watch P95 like a hawk.
+
+::: {.recording-cta}
+[Watch the recording](https://drive.google.com/drive/folders/1V61sL0zoUn0w0_hpfqACW8BueSjfsFl_?usp=sharing){.btn .btn-primary .btn-lg target="_blank"}
+:::

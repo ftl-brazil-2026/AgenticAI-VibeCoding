@@ -338,6 +338,31 @@ This index provides quick navigation to all session summaries, including date, t
 
 * * *
 
+### **Session XV: Practical AI Operations Lab**
+📅 **December 2, 2026 at 15:40 (UTC)**  
+👨‍🏫 **Presenter:** Seth Odhiambo Onyango  
+⏱️ **Duration:** 37 minutes 59 seconds  
+🎯 **Type:** Hands-On Lab - Jupyter Notebook
+
+**Key Topics:**
+- Jupyter notebooks (interactive documents with text and code)
+- Loading LLM2 model from Hugging Face
+- Defining production-relevant test questions
+- Collecting telemetry data (latency, tokens, cost, quality)
+- Calculating monitoring metrics (P50, P95, mean latency)
+- Understanding P95 percentile (worst case user experience)
+- Format compliance and operational relevance checks
+- Setting alert thresholds and triggers
+- Analyzing failed responses
+- Practical monitoring report exercise
+- Understanding what metrics mean (not just numbers)
+
+**Learning Outcome:** Master practical monitoring of AI systems using real metrics that drive decisions (continue, investigate, revise, or rollback)
+
+📄 **[Read Full Summary](Session-XV_Practical-AI-Operations-Lab.md)**
+
+* * *
+
 ## 📊 Program Structure at a Glance
 
 | Session | Topic | Type | Status |
@@ -356,6 +381,7 @@ This index provides quick navigation to all session summaries, including date, t
 | XII | Context Engineering & Codebases | Hands-On | ✅ Complete |
 | XIII | Practical Context Engineering Lab | Hands-On | ✅ Complete |
 | XIV | AI-First SDLC: Deployment & Operations | Theory | ✅ Complete |
+| XV | Practical AI Operations Lab | Hands-On | ✅ Complete |
 
 * * *
 
