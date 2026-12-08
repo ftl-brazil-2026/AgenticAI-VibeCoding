@@ -136,6 +136,7 @@ Live hands-on problem-solving session. Debug a real application (Task Manager), 
 
 Comprehensive framework for taking AI systems from prototype to reliable production service. Learn the AI-first SDLC, voice agent architecture, three required environments, responsible release processes, failure handling, security practices, monitoring strategies, and decision-making frameworks. Includes real incident case study and practical patterns.
 
+
 [Session XIV Summary](Session_Summaries/Session-XIV_AI-First-SDLC-Deployment-Operations.md){.btn .btn-primary target="_blank"}
 
 [Presentation](materials/AI_First_SDLC_Presentation_Seth_Odiambo.pdf){.btn .btn-primary target="_blank"}
@@ -157,10 +158,8 @@ Hands-on Jupyter notebook lab demonstrating practical AI monitoring. Load an LLM
 
 **Presenter:** Serra Tosun, **Status:** Confirmed **Roadmap session:** S6
 
-Description coming soon. The presenter's GitHub link will be added here once the class is confirmed.
+How to build a production-ready travel planner agent, veryfing its realiability and compreheend MCP integration for allowing agents to research, test, request and store. Serra gives a completed end-to-end approach which makes easier for students to get to know what are the best practices when creating autonomous micro-product.
 
-### Session XVI: Practical Applications and Use Cases
+[Python Notebook](materials/Serra-Agentic_AI_Travel_Agent_Step_by_Step_clean.ipynb){.btn .btn-primary target="_blank"}
 
-**Presenter:** Nouran Mansour, **Status:** Confirmed **Roadmap session:** S6
 
-Description coming soon. The presenter's GitHub link will be added here once the class is confirmed.

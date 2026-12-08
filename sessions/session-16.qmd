@@ -1,0 +1,126 @@
+---
+title: "Session XVI: Capstone - Building a Travel Planner Agent"
+---
+
+[← All session summaries](../sessions.qmd) · [← Previous: Session XV](session-15.qmd)
+
+**Date:** December 7, 2026 at 15:41 UTC · **Presenter:** Serra Tosun (Economics & Data Science, Turkey) · **Type:** Capstone Hands-On Lab (1 hour 11 minutes)
+
+## What we covered
+
+- **Capstone Project Intro** - Building a production-ready travel planner agent
+- **Agent Development Kit (ADK)** - Google's free, open-source Python framework for agents
+- **Model Context Protocol (MCP)** - Standard way to plug outside tools into AI agents
+- **Travel Agent Tools:**
+  - Search Places - Find real locations, addresses, hours, Google Maps links
+  - Look Up Weather - Real weather forecasts using Gemini API
+  - Compute Routes - Calculate travel times between places
+- **System Setup:**
+  - Python installation and version checking (3.12 minimum)
+  - Virtual environment creation and activation
+  - Pip package management and ADK installation
+- **API Keys & Security:**
+  - Google Maps API key setup
+  - Gemini API key creation
+  - `.env` file for secrets management
+  - Why NOT to push API keys to GitHub or use credit cards on public servers
+- **Project Structure:**
+  - `.env` file - Stores secrets (API keys)
+  - `agent.py` - Main program body with Gemini integration
+  - `skills/` folder - Travel concierge skill with behavioral guidelines
+  - File naming conventions for different OSes (backslash Windows, forward slash Mac/Linux)
+- **Code Components:**
+  - Configuration loading from environment variables
+  - System instructions (personality, rules, topic restrictions)
+  - Skill loading and integration
+  - Tool bundling and agent creation
+  - Model selection (Gemini 3.5 Flash Lite for token efficiency)
+- **Running the Agent:**
+  - Starting the local web server
+  - Interacting with the travel agent through browser
+  - Testing with real questions
+  - Understanding error limits (demo key max ~10 questions)
+- **Important Lessons:**
+  - Don't share API keys publicly
+  - Don't put credit cards on cloud services when deploying agents
+  - Close PowerShell to stop local server
+  - Local deployment vs. render/GitHub deployment options
+  - Save frequently with Control+S
+
+## Key Building Blocks
+
+**Google Agent Development Kit**
+- Free, open-source framework
+- Designed specifically for building AI agents
+- Not a real website builder (yet), but the future standard
+
+**Model Context Protocol (MCP)**
+- Plugs external tools into agents
+- Retrieves API keys automatically
+- Makes agents capable of real-world actions
+
+**Gemini Model Selection**
+- Using Gemini 3.5 Flash Lite (not 2.5 or regular 3.5)
+- Balance between capability and token efficiency
+- Prevents server exhaustion from rapid requests
+
+## Real Demo: Travel Questions
+
+The travel agent demonstrated:
+- Travel recommendations for Afghanistan
+- Best local food suggestions (tiramisu preferences)
+- Real-time weather forecasts
+- Rejecting unrelated questions ("What major should I study?")
+- API error handling on demo accounts
+
+## Security Best Practices Emphasized
+
+❌ **Don't do:**
+- Put API keys in code
+- Push `.env` files to GitHub
+- Use credit cards with public cloud deployments
+- Share active API keys with others
+- Store secrets in private repos (GitHub bots scan everything)
+
+✅ **Do:**
+- Use `.env` files locally
+- Delete API keys before sharing code
+- Use demo keys for learning
+- Understand token limits on free tiers
+- Keep `.env` out of version control
+
+## Technical Stack
+
+- **Language:** Python
+- **Framework:** Google Agent Development Kit (ADK)
+- **LLM:** Gemini 3.5 Flash Lite
+- **Tools:** Google Maps API, Weather API
+- **Deployment:** Local PowerShell/Terminal (not cloud-based in demo)
+- **Secret Management:** Python-dotenv
+
+## Learning Outcomes
+
+✓ Understand Agent Development Kit basics  
+✓ Set up and configure Python environment  
+✓ Create `.env` files for secure secret storage  
+✓ Build a functional agent with external tools  
+✓ Integrate Google Maps and Weather APIs  
+✓ Implement safety guardrails (topic restrictions)  
+✓ Deploy locally and test agent responses  
+✓ Understand token economics and limits  
+✓ Know security best practices for API keys  
+
+## Key Insight
+
+> This capstone shows the complete agent development pipeline: from environment setup through tool integration to live interaction. The travel agent demonstrates how modern AI agents combine language models with real-world data and tools to provide actually useful services.
+
+## Notes
+
+- Local deployment (PowerShell stops = site stops)
+- Future topics: GitHub/Render deployment, connecting multiple models
+- Tutorial code will be provided via email
+- Can be extended with custom tools and use cases
+
+::: {.recording-cta}
+[Watch the recording](https://drive.google.com/drive/folders/1V61sL0zoUn0w0_hpfqACW8BueSjfsFl_?usp=sharing){.btn .btn-primary .btn-lg target="_blank"}
+:::
